@@ -1,0 +1,9 @@
+bcrypt==4.1.2
+mysql-connector-python==9.0.0
+python-dotenv==1.0.1
+pillow
+numpy
+requests==2.31.0      # Solo si haces llamadas HTTP (API/web)
+reportlab==4.0.8      # Solo si generas PDFs
+opencv-python         # Solo si haces análisis visual avanzado
+ImageHash             # Solo si migras hash visual a librería externa
